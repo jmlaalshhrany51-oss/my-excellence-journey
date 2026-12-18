@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلتي نحو التفوق</title>
+<style>
+body {
+  margin: 0;
+  font-family: Tahoma, Arial;
+  background: #fff8fc;
+  color: #44334f;
+}
+header {
+  background: #b99bd5;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+header h1 {font-size: 34px;}
+nav {
+  background: #eadcf5;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: #583c70;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+section {
+  background: white;
+  margin: 22px auto;
+  padding: 25px;
+  border-radius: 18px;
+  max-width: 850px;
+  box-shadow: 0 3px 12px #e8dcec;
+}
+h2 {color: #986bb5;}
+button {
+  background: #b99bd5;
+  color: white;
+  border: 0;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+li {margin: 12px;}
+footer {
+  background: #b99bd5;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌸 رحلتي نحو التفوق 🌸</h1>
+<p>ابدئي اليوم واصنعي مستقبلك</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#study">جدول المذاكرة</a>
+<a href="#tips">نصائح دراسية</a>
+<a href="#quiz">اختبري نفسك</a>
+</nav>
+
+<section id="home">
+<h2>مرحباً بكِ في عالم النجاح</h2>
+<p>رحلتك نحو التفوق تبدأ بخطوة صغيرةوتنظيم وقتك هو سر نجاحك.</p>
+<p>كوني طموحة واجتهدي وثقي بقدراتك.</p>
+</section>
+
+<section id="study">
+<h2>📚 جدول المذاكرة</h2>
+<ul>
+<li>الأحد: مراجعة الرياضيات.</li>
+<li>الاثنين: مذاكرة الاحياء.</li>
+<li>الثلاثاء: مراجعة اللغة الكفايات.</li>
+<li>الأربعاء: مذاكرة اللغة الإنجليزية.</li>
+<li>الخميس: مراجعة جميع الدروس.</li>
+</ul>
+</section>
+
+<section id="tips">
+<h2>💡 نصائح دراسية</h2>
+<ul>
+<li>نظمي وقتك وحددي أهدافك.</li>
+<li>اختاري مكاناً هادئاً للمذاكرة.</li>
+<li>راجعي دروسك باستمرار.</li>
+<li>خذي استراحات قصيرة.</li>
+<li>استعدي للاختبارات مبكراً.</li>
+</ul>
+</section>
+
+<section id="quiz">
+<h2>📝 اختبري نفسك</h2>
+<p>ما أهم خطوة لتنظيم الدراسة؟</p>
+<button onclick="check(true)">تنظيم الوقت</button>
+<button onclick="check(false)">تأجيل المذاكرة</button>
+<p id="result"></p>
+</section>
+
+<footer>
+<p>رحلتي نحو التفوق | النجاح يبدأ من هنا 🌷</p>
+</footer>
+
+<script>
+function check(answer) {
+ document.getElementById("result").innerText =
+ answer ? "أحسنتي إجابة صحيحة": "حاولي مرة أخرى 💗";
+}
+</script>
+
+</body>
+</html>
